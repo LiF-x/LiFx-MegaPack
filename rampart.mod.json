@@ -29,7 +29,8 @@
     "LiF-x/OfflineRaidProtection",
     "LiF-x/OnlineAlignment",
     "LiF-x/ServerAutoloader",
-    "LiF-x/TradepostAutoLoader"
+    "LiF-x/TradepostAutoLoader",
+    "LiF-x/ClientAutoloader"
   ],
   "loadOrderHint": 300,
   "files": {
